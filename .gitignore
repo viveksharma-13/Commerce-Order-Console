@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Build and coverage artifacts
+coverage/
+.nyc_output/
+*.log
+
+# Python tooling
+.mypy_cache/
+.ruff_cache/
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
