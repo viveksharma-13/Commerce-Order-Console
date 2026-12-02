@@ -2,7 +2,7 @@
 
 **Full-stack commerce order management console** for store staff to manage products, inventory, customer orders, and order fulfillment with atomic transactions and real-time dashboard.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-00D4AA?style=for-the-badge&logo=vercel)](https://commerce-order-console.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-00D4AA?style=for-the-badge&logo=vercel)](https://viveksharma.dev)
 [![API Docs](https://img.shields.io/badge/API%20Docs-OpenAPI-85EA2D?style=for-the-badge&logo=fastapi)](https://commerce-order-console-api.onrender.com/docs)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/viveksharma-13/Commerce-Order-Console)
 
